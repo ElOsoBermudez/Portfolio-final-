@@ -1,0 +1,13 @@
+.text-block {
+  display: inline-block; /* inline to avoid invalid block nesting inside <p> */
+  margin: 0; /* allow parent to control spacing */
+  max-width: 100%;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit; /* use text color from parent section */
+}
+
+.char {
+  will-change: transform;
+  display: inline-block;
+}
