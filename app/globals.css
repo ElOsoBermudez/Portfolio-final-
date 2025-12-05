@@ -120,3 +120,14 @@
     @apply bg-background text-foreground;
   }
 }
+
+.scrambled-title span {
+  font-size: 4rem; /* text-6xl */
+  font-weight: 800;
+}
+
+@media (min-width: 768px) {
+  .scrambled-title span {
+    font-size: 6rem; /* text-8xl */
+  }
+}

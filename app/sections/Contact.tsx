@@ -7,7 +7,7 @@ export default function Contact() {
     <section className="w-full min-h-screen flex items-center bg-white text-black px-8 md:px-16">
       <div className="w-full max-w-4xl mx-auto py-24 text-center">
         <div className="text-center mb-4">
-          <ScrambledText className="text-6xl md:text-8xl font-extrabold" radius={80} duration={1} speed={0.5}>
+          <ScrambledText className="!text-6xl md:!text-8xl !font-extrabold" radius={80} duration={1} speed={0.5}>
             Contacto
           </ScrambledText>
         </div>

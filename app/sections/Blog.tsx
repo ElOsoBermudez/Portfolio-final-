@@ -25,7 +25,7 @@ export default function Blog() {
     <section className="w-full bg-gray-50 text-black px-8 md:px-16 py-24">
       <div className="w-full max-w-5xl mx-auto">
         <div className="text-center mb-8">
-          <ScrambledText className="text-6xl md:text-8xl font-extrabold" radius={80} duration={1} speed={0.5}>
+          <ScrambledText className="!text-6xl md:!text-8xl !font-extrabold" radius={80} duration={1} speed={0.5}>
             Blog
           </ScrambledText>
         </div>

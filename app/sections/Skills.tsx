@@ -15,7 +15,7 @@ export default function Skills() {
     <section className="w-full min-h-screen flex items-center bg-gray-50 text-black px-8 md:px-16">
       <div className="w-full max-w-4xl mx-auto py-24">
         <div className="text-center mb-8">
-          <ScrambledText className="text-6xl md:text-8xl font-extrabold" radius={80} duration={1} speed={0.5}>
+          <ScrambledText className="!text-6xl md:!text-8xl !font-extrabold tracking-tight" radius={80} duration={1} speed={0.5}>
             Habilidades
           </ScrambledText>
         </div>
